@@ -1,0 +1,31 @@
+// Small English/Bangla dictionary for navigation and page titles.
+const dict = {
+  dashboard: ["Dashboard", "ড্যাশবোর্ড"],
+  meals: ["Meals", "মিল"],
+  expenses: ["Bazar & Expenses", "বাজার ও খরচ"],
+  deposits: ["Deposits", "জমা"],
+  members: ["Members", "সদস্য"],
+  rooms: ["Rooms & Rent", "রুম ও ভাড়া"],
+  reports: ["Financial Reports", "আর্থিক রিপোর্ট"],
+  schedule: ["Bazar Schedule", "বাজার সূচি"],
+  notifications: ["Notifications", "নোটিফিকেশন"],
+  chat: ["Group Chat", "গ্রুপ চ্যাট"],
+  polls: ["Weekend Polls", "উইকেন্ড পোল"],
+  maintenance: ["Maintenance", "রক্ষণাবেক্ষণ"],
+  tolet: ["To-let Marketplace", "টু-লেট"],
+  marketplace: ["Second-hand Market", "পুরাতন জিনিস"],
+  settings: ["Settings", "সেটিংস"],
+  more: ["More", "আরও"],
+  welcome: ["Welcome back", "স্বাগতম"],
+  mealRate: ["Meal rate", "মিল রেট"],
+  totalMeals: ["Total meals", "মোট মিল"],
+  totalBazar: ["Bazar spent", "বাজার খরচ"],
+  totalDeposits: ["Deposits", "মোট জমা"],
+  otherExpenses: ["Other expenses", "অন্যান্য খরচ"],
+  totalMembers: ["Members", "সদস্য সংখ্যা"],
+  yourBalance: ["Your balance", "আপনার ব্যালেন্স"],
+  manage: ["Manage", "ব্যবস্থাপনা"],
+  community: ["Community", "কমিউনিটি"],
+} as const;
+export type TKey = keyof typeof dict;
+export const translate = (key: TKey, lang: "en" | "bn") => dict[key][lang === "en" ? 0 : 1];
